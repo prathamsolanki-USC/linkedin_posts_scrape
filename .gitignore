@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+state.json
+.idea/
+.vscode/
+playwright-report/
+test-results/
+blob-report/
+*.csv
